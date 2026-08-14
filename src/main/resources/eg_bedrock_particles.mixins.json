@@ -6,7 +6,8 @@
     "mixins": [
     ],
     "client": [
-        "SingleQuadParticleMixin"
+        "SingleQuadParticleMixin",
+        "TerrainParticleMixin"
     ],
     "injectors": {
         "defaultRequire": 1

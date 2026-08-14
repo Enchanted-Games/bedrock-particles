@@ -14,7 +14,7 @@ import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 
 @Mixin(SingleQuadParticle.class)
-public abstract class SingleQuadParticleMixin extends Particle {
+abstract class SingleQuadParticleMixin extends Particle {
     protected SingleQuadParticleMixin(ClientLevel level, double x, double y, double z) {
         super(level, x, y, z);
     }
